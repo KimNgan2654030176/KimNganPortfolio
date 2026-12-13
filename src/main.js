@@ -1,5 +1,5 @@
 import "./styles/main.css";
-import { hydrateStudentInfo } from "./site-config.js";
+import { initI18n } from "./i18n.js";
 import { initThreeStage } from "./three-stage.js";
 import { initMotionSystem } from "./motion.js";
 
@@ -13,6 +13,6 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
 
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-hydrateStudentInfo();
+initI18n();
 initMotionSystem();
 initThreeStage(reduced);

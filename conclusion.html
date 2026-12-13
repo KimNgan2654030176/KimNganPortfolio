@@ -1,23 +1,27 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tổng kết — Portfolio INF2501</title>
-  <script>try{if(localStorage.getItem("ruri-theme")==="dark"){document.documentElement.dataset.theme="dark";}}catch{}</script>
+  <title data-i18n="meta.titleConclusion">Conclusion — Portfolio</title>
+  <script>try { if (localStorage.getItem("ruri-theme") === "dark") { document.documentElement.dataset.theme = "dark"; } const l = localStorage.getItem("ruri-lang"); if (l === "vi" || l === "en") { document.documentElement.lang = l; } } catch { }</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Be+Vietnam+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Be+Vietnam+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <script type="module" src="/src/main.js"></script>
 </head>
+
 <body>
   <div id="scroll-progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#main-content">Chuyển tới nội dung chính</a>
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
       <!-- From Uiverse.io by StealthWorm - https://uiverse.io/StealthWorm/spotty-horse-48 -->
       <a class="site-brand brand-space" href="index.html">
-        <strong class="brand-name" data-student="hoTen">[Điền họ và tên sinh viên]</strong>
+        <strong class="brand-name" data-student="hoTen">[Enter student's full name]</strong>
         <span class="brand-space-stars-wrap" aria-hidden="true">
           <span class="brand-space-stars"></span>
         </span>
@@ -28,40 +32,50 @@
       </a>
 
       <div class="header-right">
-        <nav class="site-nav" aria-label="Điều hướng chính">
-          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
-            <span>Mục lục</span>
+        <nav class="site-nav" aria-label="Main navigation">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+            aria-controls="site-menu">
+            <span data-i18n="nav.menu">Menu</span>
           </button>
 
           <!-- From Uiverse.io by ArturCodeCraft - https://uiverse.io/ArturCodeCraft/horrible-mule-54 -->
           <ul id="site-menu" class="site-menu" popover="auto">
-            <li><a class="nav-menu-link" href="index.html">Giới thiệu</a></li>
+            <li><a class="nav-menu-link" href="index.html" data-i18n="nav.about">About</a></li>
             <li class="nav-dropdown">
-              <button class="dropdown-trigger nav-menu-link" type="button" aria-expanded="false" aria-controls="projects-submenu" popovertarget="projects-submenu">
-                <span>Dự án</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <button class="dropdown-trigger nav-menu-link" type="button" aria-expanded="false"
+                aria-controls="projects-submenu" popovertarget="projects-submenu">
+                <span data-i18n="nav.projects">Projects</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
                   <polyline points="6 9 12 15 18 9"></polyline>
                 </svg>
               </button>
               <ul id="projects-submenu" class="dropdown-list">
-                <li><a href="projects.html"><span class="plate-num-tag">00</span>Tổng quan Dự án (6 bài)</a></li>
-                <li><a href="bai1.html"><span class="plate-num-tag">01</span>Bài 1: Tệp tin và thư mục</a></li>
-                <li><a href="bai2.html"><span class="plate-num-tag">02</span>Bài 2: Tìm kiếm học thuật</a></li>
-                <li><a href="bai3.html"><span class="plate-num-tag">03</span>Bài 3: Viết Prompt hiệu quả</a></li>
-                <li><a href="bai4.html"><span class="plate-num-tag">04</span>Bài 4: Hợp tác trực tuyến</a></li>
-                <li><a href="bai5.html"><span class="plate-num-tag">05</span>Bài 5: Sáng tạo nội dung số</a></li>
-                <li><a href="bai6.html"><span class="plate-num-tag">06</span>Bài 6: AI có trách nhiệm</a></li>
+                <li><a href="projects.html"><span class="plate-num-tag">00</span><span data-i18n="nav.p0">Project Overview (6 projects)</span></a></li>
+                <li><a href="bai1.html"><span class="plate-num-tag">01</span><span data-i18n="nav.p1">Project 1: Files and Folders</span></a></li>
+                <li><a href="bai2.html"><span class="plate-num-tag">02</span><span data-i18n="nav.p2">Project 2: Academic Search</span></a></li>
+                <li><a href="bai3.html"><span class="plate-num-tag">03</span><span data-i18n="nav.p3">Project 3: Writing Effective Prompts</span></a></li>
+                <li><a href="bai4.html"><span class="plate-num-tag">04</span><span data-i18n="nav.p4">Project 4: Online Collaboration</span></a></li>
+                <li><a href="bai5.html"><span class="plate-num-tag">05</span><span data-i18n="nav.p5">Project 5: Digital Content Creation</span></a></li>
+                <li><a href="bai6.html"><span class="plate-num-tag">06</span><span data-i18n="nav.p6">Project 6: Responsible AI</span></a></li>
               </ul>
             </li>
-            <li><a class="nav-menu-link" href="conclusion.html" aria-current="page">Tổng kết</a></li>
+            <li><a class="nav-menu-link" href="conclusion.html" aria-current="page" data-i18n="nav.conclusion">Conclusion</a></li>
           </ul>
         </nav>
+
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language (English / Vietnamese)" title="Switch EN / VI">
+          <span class="lang-opt is-active" data-lang-opt="en">EN</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang-opt="vi">VI</span>
+        </button>
 
         <!-- From Uiverse.io by Madflows - https://uiverse.io/Madflows/fresh-fireant-15 -->
         <div class="theme-switch-slot">
           <div class="theme-toggle-switch">
-            <label class="theme-switch-label" title="Chuyển đổi giao diện Sáng / Tối">
-              <input id="theme-toggle" type="checkbox" class="theme-switch-checkbox" aria-label="Chuyển đổi giao diện Sáng / Tối" checked />
+            <label class="theme-switch-label" title="Toggle Light / Dark theme">
+              <input id="theme-toggle" type="checkbox" class="theme-switch-checkbox"
+                aria-label="Toggle Light / Dark theme" checked />
               <span class="theme-switch-slider"></span>
             </label>
           </div>
@@ -71,136 +85,285 @@
   </header>
 
   <main id="main-content">
-    <section class="page-header">
+    <!-- HEADER + SUMMARY METRICS STRIP -->
+    <section class="page-header conclusion-header">
       <div class="container">
-        <div class="ruri-eyebrow-bar">
-          <span class="ruri-eyebrow">[ 09 ] / TỔNG KẾT HỌC PHẦN</span>
-          <a class="mono" href="index.html">← QUAY LẠI GIỚI THIỆU</a>
+        <div class="ruri-eyebrow-bar" data-reveal>
+          <span class="ruri-eyebrow" data-i18n="conc.eyebrow">[ 09 ] / COURSE WRAP-UP</span>
+          <a class="mono" href="index.html" data-i18n="conc.back">BACK TO ABOUT ME</a>
         </div>
+
         <div class="page-header-grid">
-          <h1 data-split>TỔNG KẾT<br />INF2501<span class="accent-text">.</span></h1>
-          <p class="lead">Cảm nhận cá nhân, những kỹ năng số cốt lõi đã tích lũy, điểm tâm đắc, thách thức vượt qua và danh mục liên kết nhanh tới trọn bộ 06 bài tập.</p>
+          <h1 data-split data-i18n-html="conc.title">CONCLUSION &amp;<br />REFLECTION<span class="accent-text">.</span></h1>
+          <p class="lead hero-anim" data-i18n="conc.lead">
+            Personal reflections, core digital habits built across six chapters, proudest breakthroughs, challenges overcome, and a complete hover-preview archive of all 06 projects.
+          </p>
+        </div>
+
+        <div class="conclusion-metrics" data-reveal>
+          <div class="c-metric">
+            <strong>06</strong>
+            <span data-i18n="conc.m1">Practical Projects</span>
+          </div>
+          <div class="c-metric">
+            <strong>09</strong>
+            <span data-i18n="conc.m2">Curated Web Pages</span>
+          </div>
+          <div class="c-metric">
+            <strong>05</strong>
+            <span data-i18n="conc.m3">AI Ethics Principles</span>
+          </div>
+          <div class="c-metric">
+            <strong>01</strong>
+            <span data-i18n="conc.m4">Living Public Archive</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="crimson-statement" aria-label="Thông điệp tổng kết">
-      <div class="container crimson-statement-grid">
-        <h2>CHỦ ĐỘNG CÔNG CỤ SỐ.<br />GIỮ VỮNG CHẤT NGHỆ SĨ.</h2>
-        <p>
-          Quá trình tự hệ thống hóa 06 bài tập thành website Portfolio trực tuyến giúp mình nhận ra công nghệ số không hề khô khan — đó là công cụ thực tế giúp tổ chức tư liệu sáng tác gọn gàng và giới thiệu năng lực cá nhân chuyên nghiệp hơn.
+    <!-- FULL-BLEED EDITORIAL PINK STATEMENT BAND -->
+    <section class="crimson-statement" aria-label="Closing statement">
+      <div class="container crimson-statement-grid" data-reveal>
+        <h2 data-i18n-html="conc.bandTitle">COMMAND DIGITAL TOOLS.<br />KEEP THE ARTIST'S VOICE.</h2>
+        <p data-i18n="conc.bandDesc">
+          Curating six chapters of coursework into a living online portfolio proved that digital technology is never rigid or cold — it is a practical studio system that sharpens research, organizes creative work, and communicates original ideas with clarity.
         </p>
       </div>
     </section>
 
-    <div class="container" style="padding-bottom: clamp(4rem, 7vw, 6rem);">
-      <div class="case-card" data-reveal>
-        <h2>1. Trải nghiệm và cảm nhận cá nhân</h2>
-        <p>
-          Xuyên suốt 6 chương học của môn Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo, mình đi từ việc sắp xếp lại từng thư mục học tập, biết tra cứu tài liệu khoa học có kiểm chứng, cho tới thực hành viết Prompt rõ ngữ cảnh và đặt ra ranh giới đạo đức khi dùng AI.
-        </p>
-        <p style="margin-bottom:0;">
-          <em>[Ghi chú: Sinh viên bổ sung thêm 2–3 câu trải nghiệm thực tế của bản thân sau khi hoàn thiện đủ Bài 1–5 để đảm bảo đúng quy định tự viết cảm nhận.]</em>
-        </p>
+    <!-- [ 01 ] / PERSONAL EXPERIENCE & REFLECTION -->
+    <section class="ruri-section" aria-labelledby="conc-reflect-heading">
+      <div class="container">
+        <div class="ruri-eyebrow-bar" data-reveal>
+          <span class="ruri-eyebrow" data-i18n="conc.s1Eyebrow">[ 01 ] / PERSONAL REFLECTION</span>
+          <span class="mono" data-i18n="conc.s1Meta">CHAPTER 01 — 06</span>
+        </div>
+
+        <div class="reflection-spread">
+          <aside class="reflection-rail" data-reveal>
+            <span class="mono" style="color:var(--accent);" data-i18n="conc.railTag">LEARNING ARC</span>
+            <ol class="arc-steps">
+              <li><span>01</span><span data-i18n="conc.arc1">Organize data &amp; cloud files cleanly</span></li>
+              <li><span>02</span><span data-i18n="conc.arc2">Search &amp; verify scholarly sources</span></li>
+              <li><span>03</span><span data-i18n="conc.arc3">Craft structured, contextual prompts</span></li>
+              <li><span>04</span><span data-i18n="conc.arc4">Collaborate smoothly in real time</span></li>
+              <li><span>05</span><span data-i18n="conc.arc5">Co-create digital visual content</span></li>
+              <li><span>06</span><span data-i18n="conc.arc6">Uphold transparent AI ethics</span></li>
+            </ol>
+          </aside>
+
+          <div class="reflection-body" data-reveal>
+            <h2 id="conc-reflect-heading" data-i18n-html="conc.s1Title">EXPERIENCE &amp; GROWTH<span class="accent-text">.</span></h2>
+            <p class="about-lead" data-i18n="conc.s1Lead">
+              Across all six chapters of Introduction to Digital Technology &amp; AI Applications (INF2501), my workflow shifted from ad-hoc habits to deliberate, repeatable digital craft.
+            </p>
+            <p style="color:var(--ink-soft);" data-i18n="conc.s1P1">
+              Starting from rebuilding how I name and back up study folders, I moved into querying peer-reviewed sources with advanced operators, refining prompts by defining role and constraints, collaborating cleanly online, and setting firm ethical lines when using generative AI.
+            </p>
+            <p style="color:var(--ink-soft);" data-i18n="conc.s1P2">
+              More importantly, turning coursework into a cohesive web portfolio bridged my identity as an art student with contemporary digital presentation — treating layout, typography, and interaction as extensions of visual storytelling.
+            </p>
+
+            <div class="student-note-box">
+              <span class="mono" data-i18n="conc.noteTag">STUDENT PERSONAL NOTE</span>
+              <p data-i18n="conc.noteBody">
+                [Add 2–3 personal sentences reflecting on your own favorite hands-on moment after completing Projects 1–5 so this reflection stays 100% authentic to your coursework.]
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="compare-grid">
-        <article class="case-card" data-reveal style="margin-bottom:0;">
-          <h2>2. Kiến thức &amp; kỹ năng quan trọng nhất</h2>
-          <ul class="checklist">
-            <li>Kỷ luật quản lý thư mục, đặt tên tệp và lưu trữ đám mây an toàn.</li>
-            <li>Tìm kiếm học thuật bằng toán tử nâng cao và kiểm chứng độ tin cậy nguồn tin.</li>
-            <li>Viết Prompt có ngữ cảnh rõ ràng và biết phát hiện lỗi ảo giác trích dẫn của AI.</li>
-            <li>Phối hợp nhóm trực tuyến, sáng tạo nội dung số và trích dẫn AI minh bạch theo chuẩn APA 7th.</li>
-          </ul>
-        </article>
+    <!-- [ 02 ] / CORE KNOWLEDGE & SKILLS GAINED -->
+    <section class="ruri-section" aria-labelledby="conc-skills-heading">
+      <div class="container">
+        <div class="ruri-eyebrow-bar" data-reveal>
+          <span class="ruri-eyebrow" data-i18n="conc.s2Eyebrow">[ 02 ] / KEY COMPETENCIES</span>
+          <span class="mono" data-i18n="conc.s2Meta">FOUR CORE PILLARS</span>
+        </div>
 
-        <article class="case-card" data-reveal style="margin-bottom:0;">
-          <h2>3. Điểm tâm đắc &amp; thách thức vượt qua</h2>
-          <p>
-            <strong>Điểm tâm đắc nhất:</strong> Thiết kế trọn bộ Portfolio 9 trang theo phong cách tạp chí mỹ thuật hiện đại, nơi cả 6 bài tập và sản phẩm Infographic được trưng bày đồng bộ, sắc nét.
-          </p>
-          <p style="margin-bottom:0;">
-            <strong>Thách thức lớn nhất:</strong> Cân bằng giữa tính thẩm mỹ nghệ thuật, hiệu ứng tương tác mượt trên cả máy tính lẫn điện thoại và bố cục rõ ràng để giảng viên dễ dàng chấm điểm từng mục.
-          </p>
-        </article>
+        <h2 id="conc-skills-heading" data-reveal data-i18n-html="conc.s2Title">WHAT STAYS WITH ME<span class="accent-text">.</span></h2>
+
+        <div class="goals-grid" data-reveal>
+          <article class="goal-cell">
+            <div class="goal-head">
+              <span class="goal-num">01</span>
+              <span class="mono" data-i18n="conc.k1Tag">DATA DISCIPLINE</span>
+            </div>
+            <h3 data-i18n="conc.k1Title">Structured files &amp; safe cloud backup</h3>
+            <p data-i18n="conc.k1Desc">
+              Consistent directory trees, clean ASCII naming rules, and versioned cloud storage so artwork, sketches, and reports are always retrievable in seconds.
+            </p>
+          </article>
+
+          <article class="goal-cell">
+            <div class="goal-head">
+              <span class="goal-num">02</span>
+              <span class="mono" data-i18n="conc.k2Tag">CRITICAL RESEARCH</span>
+            </div>
+            <h3 data-i18n="conc.k2Title">Academic search &amp; source verification</h3>
+            <p data-i18n="conc.k2Desc">
+              Combining exact-phrase, filetype, and site operators on Google Scholar with credibility checks to separate reliable research from unverified claims.
+            </p>
+          </article>
+
+          <article class="goal-cell">
+            <div class="goal-head">
+              <span class="goal-num">03</span>
+              <span class="mono" data-i18n="conc.k3Tag">AI LITERACY</span>
+            </div>
+            <h3 data-i18n="conc.k3Title">Contextual prompting &amp; hallucination detection</h3>
+            <p data-i18n="conc.k3Desc">
+              Structuring prompts with explicit roles, audience, and constraints — while cross-checking every AI output and refusing to trust fabricated references.
+            </p>
+          </article>
+
+          <article class="goal-cell">
+            <div class="goal-head">
+              <span class="goal-num">04</span>
+              <span class="mono" data-i18n="conc.k4Tag">ETHICAL COLLABORATION</span>
+            </div>
+            <h3 data-i18n="conc.k4Title">Online teamwork &amp; transparent attribution</h3>
+            <p data-i18n="conc.k4Desc">
+              Co-editing cloud workspaces effectively, creating expressive digital content, and disclosing AI assistance transparently following APA 7th standards.
+            </p>
+          </article>
+        </div>
       </div>
+    </section>
 
-      <section class="case-card" style="margin-top:1.75rem;" data-reveal aria-labelledby="index-heading">
-        <span class="ruri-eyebrow">LIÊN KẾT NHANH · RÊ CHUỘT ĐỂ XEM ẢNH BÌA TỪNG BÀI</span>
-        <h2 id="index-heading" style="margin-top:0.5rem;">4. Toàn bộ 06 bài tập đã biên tập</h2>
+    <!-- [ 03 ] / PROUDEST ACHIEVEMENT vs CHALLENGE OVERCOME -->
+    <section class="ruri-section" aria-labelledby="conc-duality-heading">
+      <div class="container">
+        <div class="ruri-eyebrow-bar" data-reveal>
+          <span class="ruri-eyebrow" data-i18n="conc.s3Eyebrow">[ 03 ] / HIGHLIGHT &amp; CHALLENGE</span>
+          <span class="mono" data-i18n="conc.s3Meta">LOOKING BACK</span>
+        </div>
 
-        <div class="index-list">
-          <a class="index-row" href="bai1.html" data-preview-img="assets/images/cover_bai1.jpg">
-            <strong>01 · Thao tác cơ bản với tệp tin và thư mục</strong>
-            <span class="mono">Chương 1 · ↗</span>
+        <h2 id="conc-duality-heading" class="sr-only" data-i18n="conc.s3Sr">Proudest Achievement and Challenge Overcome</h2>
+
+        <div class="duality-grid" data-reveal>
+          <article class="duality-card is-obsidian vf-corners">
+            <div class="duality-head">
+              <span class="mono" style="color:var(--accent);" data-i18n="conc.hlTag">01 · PROUDEST ACHIEVEMENT</span>
+              <span class="mono" style="color:rgba(245,240,233,0.6);">★</span>
+            </div>
+            <h3 data-i18n-html="conc.hlTitle">DESIGNING AN ART-DRIVEN<br />PORTFOLIO SYSTEM<span class="accent-text">.</span></h3>
+            <p data-i18n="conc.hlBody">
+              Unifying all 09 pages under one editorial pink-and-ink visual language — pairing custom manga &amp; isometric illustrations, smooth GSAP motion, and a complete Responsible AI report &amp; infographic into a cohesive showcase instead of a generic template.
+            </p>
+          </article>
+
+          <article class="duality-card is-paper">
+            <div class="duality-head">
+              <span class="mono" style="color:var(--accent);" data-i18n="conc.chTag">02 · BIGGEST CHALLENGE OVERCOME</span>
+              <span class="mono" style="color:var(--ink-dim);">△</span>
+            </div>
+            <h3 data-i18n-html="conc.chTitle">BALANCING ARTISTIC FLAIR<br />WITH RUBRIC CLARITY<span class="accent-text">.</span></h3>
+            <p data-i18n="conc.chBody">
+              Making interactive motion, dark/light themes, and bilingual content feel expressive while staying fast, responsive across desktop and mobile, and effortlessly scannable so lecturers can evaluate every requirement without friction.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [ 04 ] / COMPLETE 06-PROJECT QUICK ARCHIVE WITH HOVER PREVIEW -->
+    <section class="ruri-section" aria-labelledby="index-heading">
+      <div class="container">
+        <div class="ruri-eyebrow-bar" data-reveal>
+          <span class="ruri-eyebrow" data-i18n="conc.s4Eyebrow">[ 04 ] / QUICK ARCHIVE INDEX</span>
+          <span class="mono" data-i18n="conc.s4Meta">HOVER ROW TO PREVIEW ARTWORK</span>
+        </div>
+
+        <div class="margins-head" data-reveal style="margin-bottom:1.5rem;">
+          <h2 id="index-heading" style="margin-bottom:0;" data-i18n-html="conc.s4Title">ALL 06 PROJECTS<span class="accent-text">.</span></h2>
+          <p data-i18n="conc.s4Lead">Jump straight into any chapter's goals, workflow, screenshots, and final artifacts.</p>
+        </div>
+
+        <div class="index-list" data-reveal>
+          <a class="index-row" href="bai1.html" data-preview-img="assets/images/cover_bai1.webp">
+            <strong data-i18n="conc.row1">01 · Essential File &amp; Folder Operations</strong>
+            <span class="mono" data-i18n="conc.ch1Tag">Chapter 1</span>
           </a>
-          <a class="index-row" href="bai2.html" data-preview-img="assets/images/cover_bai2.jpg">
-            <strong>02 · Tìm kiếm và đánh giá thông tin học thuật</strong>
-            <span class="mono">Chương 2 · ↗</span>
+          <a class="index-row" href="bai2.html" data-preview-img="assets/images/cover_bai2.webp">
+            <strong data-i18n="conc.row2">02 · Academic Search &amp; Source Evaluation</strong>
+            <span class="mono" data-i18n="conc.ch2Tag">Chapter 2</span>
           </a>
-          <a class="index-row" href="bai3.html" data-preview-img="assets/images/cover_bai3.jpg">
-            <strong>03 · Viết Prompt hiệu quả cho tác vụ học tập</strong>
-            <span class="mono">Chương 3 · ↗</span>
+          <a class="index-row" href="bai3.html" data-preview-img="assets/images/cover_bai3.webp">
+            <strong data-i18n="conc.row3">03 · Writing Effective Study Prompts</strong>
+            <span class="mono" data-i18n="conc.ch3Tag">Chapter 3</span>
           </a>
-          <a class="index-row" href="bai4.html" data-preview-img="assets/images/cover_bai4.jpg">
-            <strong>04 · Sử dụng công cụ hợp tác trực tuyến</strong>
-            <span class="mono">Chương 4 · ↗</span>
+          <a class="index-row" href="bai4.html" data-preview-img="assets/images/cover_bai4.webp">
+            <strong data-i18n="conc.row4">04 · Online Collaboration Tools</strong>
+            <span class="mono" data-i18n="conc.ch4Tag">Chapter 4</span>
           </a>
-          <a class="index-row" href="bai5.html" data-preview-img="assets/images/cover_bai5.jpg">
-            <strong>05 · Sáng tạo nội dung số với AI tạo sinh</strong>
-            <span class="mono">Chương 5 · ↗</span>
+          <a class="index-row" href="bai5.html" data-preview-img="assets/images/cover_bai5.webp">
+            <strong data-i18n="conc.row5">05 · Digital Content Creation with Generative AI</strong>
+            <span class="mono" data-i18n="conc.ch5Tag">Chapter 5</span>
           </a>
           <a class="index-row" href="bai6.html" data-preview-img="assets/images/infographic_ai_co_trach_nhiem.png">
-            <strong>06 · Sử dụng AI có trách nhiệm trong học tập &amp; nghiên cứu</strong>
-            <span class="mono" style="color:var(--accent);">Hoàn thiện · ↗</span>
+            <strong data-i18n="conc.row6">06 · Responsible AI in Study &amp; Research</strong>
+            <span class="mono" style="color:var(--accent);" data-i18n="conc.ch6Tag">Completed</span>
           </a>
         </div>
-      </section>
 
-      <div id="hover-preview" aria-hidden="true">
-        <img id="hover-preview-img" src="" alt="" />
+        <div id="hover-preview" aria-hidden="true">
+          <img id="hover-preview-img" src="" alt="" />
+        </div>
       </div>
-    </div>
+    </section>
   </main>
 
   <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-caption">
     <div class="lightbox-bar">
       <h2 id="lightbox-caption" class="lightbox-caption"></h2>
       <form method="dialog">
-        <button class="lightbox-close" value="close" autofocus>Đóng</button>
+        <button class="lightbox-close" value="close" autofocus data-i18n="common.close">Close</button>
       </form>
     </div>
     <img id="lightbox-img" class="lightbox-img" src="" alt="" />
   </dialog>
 
-  <section class="footer-upper" aria-label="Điều hướng nhanh cuối trang">
+  <section class="footer-upper" aria-label="Quick footer navigation">
     <div class="container">
       <div class="ruri-eyebrow-bar">
-        <span class="ruri-eyebrow">[ 05 ] / TỔNG KẾT &amp; ĐIỀU HƯỚNG</span>
+        <span class="ruri-eyebrow" data-i18n="conc.footerEyebrow">[ 05 ] / CONTINUE EXPLORING</span>
         <span class="mono">NUAE · INF2501 · 2026</span>
       </div>
       <div class="footer-cta-grid">
         <div>
-          <h2 style="margin-bottom:0;">KHÉP LẠI<br />HÀNH TRÌNH<span class="accent-text">.</span></h2>
+          <h2 style="margin-bottom:0;" data-i18n-html="conc.footerTitle">BACK TO THE<br />ARCHIVE<span class="accent-text">.</span></h2>
         </div>
         <div>
           <div class="footer-accent-bar"></div>
-          <p style="color:var(--ink-soft); max-width:44ch; margin-bottom:1.5rem;">
-            Toàn bộ 06 bài tập thực hành, cảm nhận cá nhân và sản phẩm học phần Công nghệ số &amp; Ứng dụng AI đều được hệ thống hóa công khai trong Portfolio này.
+          <p style="color:var(--ink-soft); max-width:44ch; margin-bottom:1.5rem;" data-i18n="conc.footerDesc">
+            Browse all six chapter cards with category filters, inspect Project 6's infographic poster, or return to the About Me profile.
           </p>
-          <a class="split-cta" href="conclusion.html">
-            <span class="split-cta-label">Đọc trang Tổng kết</span>
-            <span class="split-cta-arrow" aria-hidden="true"><span>↗</span></span>
+          <!-- From Uiverse.io by aguerquin - https://uiverse.io/aguerquin/pretty-bat-39 -->
+          <a class="cube-cta" href="projects.html">
+            <span class="cube-cta-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                <path d="M8 7h8" />
+                <path d="M8 11h6" />
+              </svg>
+            </span>
+            <span class="cube-cta-box">
+              <span class="cube-cta-side cube-cta-front" data-i18n="conc.footerCtaFront">Explore all 06 projects</span>
+              <span class="cube-cta-side cube-cta-top" data-i18n="conc.footerCtaTop">Open Project Archive</span>
+            </span>
           </a>
         </div>
       </div>
       <div class="footer-index-row">
         <span class="ruri-eyebrow">SITE INDEX / 01—09</span>
         <div class="footer-index-links">
-          <a class="ruri-link" href="index.html">Giới thiệu ↗</a>
-          <a class="ruri-link" href="projects.html">06 Dự án ↗</a>
-          <a class="ruri-link" href="conclusion.html">Tổng kết ↗</a>
+          <a class="ruri-link" href="index.html" data-i18n="nav.about">About</a>
+          <a class="ruri-link" href="projects.html" data-i18n="nav.projects">Projects</a>
+          <a class="ruri-link" href="bai6.html" data-i18n="conc.linkBai6">Project 6 · AI Ethics</a>
         </div>
       </div>
     </div>
@@ -208,12 +371,13 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-wordmark" aria-hidden="true">INF2501<span class="dot">.</span></div>
+      <div class="footer-wordmark" aria-hidden="true">KIMNGAN<span class="dot">.</span></div>
     </div>
     <div class="footer-inner">
-      <p><strong><span data-student="hoTen">[Điền họ và tên sinh viên]</span></strong> — MSSV: <span data-student="maSV">[Điền mã sinh viên]</span> — Lớp: <span data-student="lop">[Điền lớp]</span></p>
-      <p>Học phần: <span data-student="hocPhan">Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501)</span></p>
+      <p data-i18n-html="footer.studentLine"><strong><span data-student="hoTen">[Enter student's full name]</span></strong> — Student ID: <span data-student="maSV">[Enter student ID]</span> — Class: <span data-student="lop">[Enter class]</span></p>
+      <p data-i18n-html="footer.courseLine">Course: <span data-student="hocPhan">Introduction to Digital Technology &amp; AI Applications (INF2501)</span></p>
     </div>
   </footer>
 </body>
+
 </html>
