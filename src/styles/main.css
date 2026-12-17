@@ -2149,8 +2149,8 @@ p {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  object-position: center bottom;
+  object-fit: cover;
+  object-position: center 20%;
   will-change: transform, filter;
   filter: drop-shadow(0px 0px 0px rgba(232, 93, 117, 0));
   transition: filter 0.38s cubic-bezier(0.22, 1, 0.36, 1);
@@ -2666,6 +2666,99 @@ p {
   margin: 0;
   font-size: 0.9rem;
   color: var(--ink-soft);
+}
+
+/* Project 1 Directory Tree & Project 2 Academic Table */
+.code-tree {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.65;
+  padding: 1.15rem 1.35rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--rule-strong);
+  border-left: 4px solid var(--accent);
+  color: var(--ink);
+  overflow-x: auto;
+  margin: 0.85rem 0 1.25rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 0.85rem 0 1.5rem;
+  border: 1px solid var(--rule-strong);
+}
+
+.editorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background: var(--bg-card);
+  min-width: 640px;
+}
+
+.editorial-table thead th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.78rem 0.9rem;
+  background: var(--ink);
+  color: var(--bg);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.editorial-table tbody td {
+  padding: 0.82rem 0.9rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  color: var(--ink-soft);
+}
+
+.editorial-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.editorial-table tbody tr:hover {
+  background: var(--bg-elev);
+}
+
+.editorial-table .muted {
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+}
+
+.rate-pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 0.22rem 0.55rem;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+}
+
+.rate-pill.is-top {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #f5f0e9;
+}
+
+.harvard-list {
+  margin: 0.85rem 0 0;
+  padding-left: 1.35rem;
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--ink-soft);
+}
+
+.harvard-list li {
+  padding-left: 0.2rem;
 }
 
 .compare-box h3 {
