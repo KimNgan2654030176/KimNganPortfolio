@@ -2576,6 +2576,98 @@ p {
   border-top: 3px solid var(--accent);
 }
 
+.compare-box.mid {
+  border-top: 3px solid var(--ink);
+}
+
+/* Project 3 Report Banner & 3-Tier Prompt Showcase */
+.report-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding: 1.25rem 1.45rem;
+  border: 1px solid var(--rule-strong);
+  border-left: 4px solid var(--accent);
+  background: var(--bg-elev);
+  margin-bottom: 1.5rem;
+}
+
+.report-banner p {
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  max-width: 54ch;
+}
+
+.prompt-task-panel {
+  margin-bottom: 1.75rem;
+}
+
+.prompt-task-panel[hidden] {
+  display: none;
+}
+
+.task-panel-head {
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.task-panel-head h4 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0.3rem 0 0;
+}
+
+.prompt-tiers {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.tier-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  color: var(--ink);
+}
+
+.compare-box.forbid .tier-badge {
+  color: var(--accent);
+}
+
+.compare-box.allow .tier-badge {
+  color: #1f7a4c;
+}
+
+:root[data-theme="dark"] .compare-box.allow .tier-badge {
+  color: #4ade80;
+}
+
+.prompt-quote {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg-card);
+  border: 1px solid var(--rule);
+  padding: 0.7rem 0.9rem;
+  margin: 0 0 0.65rem;
+}
+
+.tier-eval {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
 .compare-box h3 {
   margin-top: 0;
   font-size: 1.35rem;

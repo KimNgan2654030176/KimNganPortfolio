@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bài 3 — Portfolio INF2501</title>
-  <script>try{if(localStorage.getItem("ruri-theme")==="dark"){document.documentElement.dataset.theme="dark";}}catch{}</script>
+  <title>Dự án 3: Viết Prompt hiệu quả — Portfolio INF2501</title>
+  <script>try { if (localStorage.getItem("ruri-theme") === "dark") { document.documentElement.dataset.theme = "dark"; } const l = localStorage.getItem("ruri-lang"); if (l === "vi" || l === "en") { document.documentElement.lang = l; } } catch { }</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Be+Vietnam+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -44,13 +44,13 @@
                 </svg>
               </button>
               <ul id="projects-submenu" class="dropdown-list">
-                <li><a href="projects.html"><span class="plate-num-tag">00</span>Tổng quan Dự án (6 bài)</a></li>
-                <li><a href="bai1.html"><span class="plate-num-tag">01</span>Bài 1: Tệp tin và thư mục</a></li>
-                <li><a href="bai2.html"><span class="plate-num-tag">02</span>Bài 2: Tìm kiếm học thuật</a></li>
-                <li><a href="bai3.html" aria-current="page"><span class="plate-num-tag">03</span>Bài 3: Viết Prompt hiệu quả</a></li>
-                <li><a href="bai4.html"><span class="plate-num-tag">04</span>Bài 4: Hợp tác trực tuyến</a></li>
-                <li><a href="bai5.html"><span class="plate-num-tag">05</span>Bài 5: Sáng tạo nội dung số</a></li>
-                <li><a href="bai6.html"><span class="plate-num-tag">06</span>Bài 6: AI có trách nhiệm</a></li>
+                <li><a href="projects.html"><span class="plate-num-tag">00</span>Tổng quan Dự án (6 dự án)</a></li>
+                <li><a href="bai1.html"><span class="plate-num-tag">01</span>Dự án 1: Tệp tin và thư mục</a></li>
+                <li><a href="bai2.html"><span class="plate-num-tag">02</span>Dự án 2: Tìm kiếm học thuật</a></li>
+                <li><a href="bai3.html" aria-current="page"><span class="plate-num-tag">03</span>Dự án 3: Viết Prompt hiệu quả</a></li>
+                <li><a href="bai4.html"><span class="plate-num-tag">04</span>Dự án 4: Hợp tác trực tuyến</a></li>
+                <li><a href="bai5.html"><span class="plate-num-tag">05</span>Dự án 5: Sáng tạo nội dung số</a></li>
+                <li><a href="bai6.html"><span class="plate-num-tag">06</span>Dự án 6: AI có trách nhiệm</a></li>
               </ul>
             </li>
             <li><a class="nav-menu-link" href="conclusion.html">Tổng kết</a></li>
@@ -75,68 +75,242 @@
       <div class="container">
         <div class="ruri-eyebrow-bar">
           <span class="ruri-eyebrow">[ 03 ] / CHƯƠNG 3 · TỔNG QUAN VỀ TRÍ TUỆ NHÂN TẠO</span>
-          <a class="mono" href="projects.html">← QUAY LẠI DỰ ÁN</a>
+          <a class="mono" href="projects.html">QUAY LẠI DỰ ÁN</a>
         </div>
         <div class="page-header-grid">
-          <h1 data-split>Bài tập 3: Viết Prompt hiệu quả<span class="accent-text">.</span></h1>
-          <p class="lead">So sánh trực tiếp giữa Prompt ban đầu và Prompt cải tiến có ngữ cảnh rõ ràng cùng phân tích đầu ra AI.</p>
+          <h1 data-split>Dự án 3: Viết Prompt hiệu quả<span class="accent-text">.</span></h1>
+          <p class="lead">Thực nghiệm 09 phiên bản Prompt qua 03 tác vụ học tập ngành Mỹ thuật (Cơ bản — Cải tiến — Nâng cao) trên ChatGPT, phân tích hiệu quả và đúc kết công thức R–C–T–F–V.</p>
         </div>
       </div>
     </section>
 
     <div class="container case-layout">
-      <aside class="case-rail" aria-label="Thông tin bài tập">
-        <div class="rail-title">Hồ sơ bài tập · 03</div>
+      <aside class="case-rail" aria-label="Hồ sơ dự án">
+        <div class="rail-title">Hồ sơ dự án · 03</div>
         <div class="rail-meta">
           <div><span>Trọng số</span><strong>0,75 / 4,0 điểm</strong></div>
-          <div><span>Trạng thái</span><strong>Chờ cập nhật bài SV</strong></div>
-          <div><span>Công cụ</span><strong>ChatGPT / Gemini (Ghi rõ phiên bản)</strong></div>
+          <div><span>Trạng thái</span><strong style="color:var(--accent);">Đã hoàn thiện 100%</strong></div>
+          <div><span>Công cụ</span><strong>ChatGPT (GPT-4o · phiên sạch)</strong></div>
+          <div><span>Phạm vi</span><strong>03 tác vụ · 09 Prompt · 03 ảnh đối chiếu</strong></div>
         </div>
         <ul class="rail-toc">
-          <li><a href="#muc-tieu">a. Mục tiêu bài tập</a></li>
+          <li><a href="#muc-tieu">a. Mục tiêu dự án</a></li>
           <li><a href="#qua-trinh">b. Quá trình thực hiện</a></li>
-          <li><a href="#san-pham">c. Sản phẩm cuối cùng</a></li>
+          <li><a href="#san-pham">c. Sản phẩm &amp; So sánh 09 Prompt</a></li>
+          <li><a href="#phan-tich">d. Phân tích &amp; Nguyên tắc R–C–T–F–V</a></li>
         </ul>
       </aside>
 
       <div class="case-content">
+        <!-- a. MỤC TIÊU -->
         <article id="muc-tieu" class="case-card" data-reveal>
-          <h2>a. Mục tiêu bài tập</h2>
-          <p>Làm chủ cấu trúc viết câu lệnh (Prompt Engineering) gồm vai trò, ngữ cảnh, nhiệm vụ và định dạng đầu ra để tối ưu hiệu quả hỗ trợ học tập từ AI.</p>
+          <h2>a. Mục tiêu dự án</h2>
+          <p>
+            Phát triển kỹ năng thiết kế câu lệnh (<strong>Prompt Engineering</strong>) có hệ thống để khai thác tối đa khả năng hỗ trợ học tập của các mô hình ngôn ngữ lớn (LLM), đồng thời nhận diện rõ giới hạn của AI khi thiếu ngữ cảnh, thiếu định dạng hoặc thiếu ràng buộc kiểm chứng.
+          </p>
+          <p style="margin-bottom:0;">
+            Qua thực nghiệm trực tiếp, sinh viên rèn khả năng vận dụng các kỹ thuật chuyên sâu như <strong>Role Prompting</strong>, <strong>Chain-of-Thought (CoT)</strong>, <strong>Few-Shot Examples</strong> và <strong>Verification Guardrails</strong> vào các tác vụ học thuật ngành Mỹ thuật – Nghệ thuật.
+          </p>
         </article>
 
+        <!-- b. QUÁ TRÌNH THỰC HIỆN -->
         <article id="qua-trinh" class="case-card" data-reveal>
           <h2>b. Tóm tắt quá trình thực hiện</h2>
-          <p>[Điền tóm tắt quá trình sinh viên đặt Prompt vòng 1, nhận xét điểm yếu của kết quả ban đầu, bổ sung ràng buộc ở Prompt vòng 2 và đánh giá sự khác biệt.]</p>
+          <p>
+            Quá trình thực nghiệm được triển khai bài bản qua 4 bước trên <strong>ChatGPT</strong> (mở phiên hội thoại mới hoàn toàn cho mỗi lần chạy để tránh nhiễm ngữ cảnh trước đó):
+          </p>
+          <ul class="checklist">
+            <li><strong>Bước 1 — Chọn 03 tác vụ học tập cốt lõi gắn chuyên ngành NUAE:</strong> (1) Tóm tắt tài liệu học thuật về <em>Tranh dân gian Đông Hồ</em>; (2) Giải thích khái niệm <em>Tỷ lệ vàng trong bố cục tạo hình</em>; (3) Tạo bộ câu hỏi ôn tập chuyên đề <em>Trường phái Ấn tượng (Impressionism)</em>.</li>
+            <li><strong>Bước 2 — Thiết kế 09 phiên bản Prompt (3 cấp độ/tác vụ):</strong> Từ câu lệnh <em>Cơ bản</em> ngắn gọn → <em>Cải tiến</em> có cấu trúc, đối tượng, giới hạn từ → <em>Nâng cao</em> tích hợp Role Prompting, Chain-of-Thought, Few-Shot và ràng buộc chống bịa đặt nguồn.</li>
+            <li><strong>Bước 3 — Chạy thử &amp; lưu ảnh chụp minh chứng thật:</strong> Đối chiếu trực tiếp đầu ra của ChatGPT giữa bản Cơ bản và bản Nâng cao, chụp màn hình ghép song song cho từng tác vụ.</li>
+            <li><strong>Bước 4 — Phân tích &amp; tổng hợp nguyên tắc:</strong> Chấm điểm định lượng 05 tiêu chí, lý giải cơ chế hoạt động của LLM và đúc kết công thức <strong>R–C–T–F–V</strong> vào báo cáo 4 trang chuẩn form NUAE.</li>
+          </ul>
         </article>
 
+        <!-- c. SẢN PHẨM CUỐI CÙNG -->
         <article id="san-pham" class="case-card" data-reveal>
           <h2>c. Sản phẩm cuối cùng</h2>
-          <div class="placeholder-dropzone">
-            <strong>Khu vực nhúng sản phẩm thật của sinh viên</strong>
-            <p style="margin-bottom:0;">Khung so sánh trực quan Prompt ban đầu vs Prompt cải tiến + đầu ra AI tương ứng (bên dưới đã dựng sẵn bộ lọc xem tương tác).</p>
-          </div>
-          <div class="filter-bar" role="group" aria-label="Chế độ xem so sánh Prompt" style="margin-top:1rem; margin-bottom:1rem;">
-            <button class="filter-btn" type="button" data-prompt-tab="both" aria-pressed="true">Xem song song</button>
-            <button class="filter-btn" type="button" data-prompt-tab="v1" aria-pressed="false">Chỉ Prompt ban đầu</button>
-            <button class="filter-btn" type="button" data-prompt-tab="v2" aria-pressed="false">Chỉ Prompt cải tiến</button>
-          </div>
-          <div class="compare-grid">
-            <div class="compare-box forbid" data-prompt-panel="v1">
-              <h3>Prompt ban đầu (Chưa tối ưu)</h3>
-              <p>[Dán nguyên văn câu lệnh vòng 1 và tóm tắt nhược điểm của đầu ra AI tại đây]</p>
+
+          <div class="report-banner">
+            <div>
+              <span class="mono" style="color:var(--accent);">BÁO CÁO THỰC HÀNH HOÀN CHỈNH · CHUẨN NUAE</span>
+              <p style="margin:0.35rem 0 0;">Báo cáo đầy đủ gồm 01 trang bìa + 04 trang nội dung, 04 bảng so sánh và 03 ảnh chụp màn hình thử nghiệm trực tiếp trên ChatGPT.</p>
             </div>
-            <div class="compare-box allow" data-prompt-panel="v2">
-              <h3>Prompt cải tiến (Có vai trò &amp; ràng buộc)</h3>
-              <p>[Dán nguyên văn câu lệnh vòng 2 đã tinh chỉnh và kết quả cải thiện rõ rệt tại đây]</p>
+            <a class="btn-sharp" href="assets/BaoCao_Bai3_VietPromptHieuQua.pdf" target="_blank" rel="noopener">Mở báo cáo PDF (5 trang)</a>
+          </div>
+
+          <h3>So sánh tương tác 03 tác vụ &amp; 09 phiên bản Prompt</h3>
+          <p>Chọn từng tác vụ bên dưới để xem chi tiết câu lệnh 3 cấp độ, đánh giá đầu ra AI và bấm vào ảnh chụp màn hình để phóng to kiểm tra.</p>
+
+          <div class="filter-bar" role="group" aria-label="Chọn tác vụ thực nghiệm Prompt" style="margin-top:0.85rem; margin-bottom:1.35rem;">
+            <button class="filter-btn" type="button" data-prompt-tab="t1" aria-pressed="true">01 · Tóm tắt học liệu</button>
+            <button class="filter-btn" type="button" data-prompt-tab="t2" aria-pressed="false">02 · Giải thích khái niệm</button>
+            <button class="filter-btn" type="button" data-prompt-tab="t3" aria-pressed="false">03 · Tạo đề ôn tập</button>
+            <button class="filter-btn" type="button" data-prompt-tab="all" aria-pressed="false">Xem cả 03 tác vụ</button>
+          </div>
+
+          <!-- TÁC VỤ 1 -->
+          <section class="prompt-task-panel" data-prompt-panel="t1">
+            <div class="task-panel-head">
+              <span class="mono" style="color:var(--accent);">TÁC VỤ 01 · TÓM TẮT TÀI LIỆU HỌC THUẬT</span>
+              <h4>Chủ đề: Ngôn ngữ tạo hình &amp; chất liệu tranh dân gian Đông Hồ</h4>
+            </div>
+
+            <div class="prompt-tiers">
+              <div class="compare-box forbid">
+                <span class="tier-badge">01 · CƠ BẢN</span>
+                <p class="prompt-quote">"Tóm tắt cho tôi về tranh dân gian Đông Hồ."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Đoạn văn trải dàn từ nguồn gốc làng nghề, chủ đề tranh đến bảo tồn UNESCO. Chung chung như bài tổng quan phổ thông, chưa xoáy sâu vào ngôn ngữ tạo hình.</p>
+              </div>
+
+              <div class="compare-box mid">
+                <span class="tier-badge">02 · CẢI TIẾN (CÓ CẤU TRÚC)</span>
+                <p class="prompt-quote">"Hãy tóm tắt đặc trưng nghệ thuật của tranh dân gian Đông Hồ cho sinh viên năm nhất ngành Mỹ thuật trong khoảng 200 từ. Chia rõ 3 mục: Chất liệu giấy – màu, Kỹ thuật khắc ván in, và Ngôn ngữ tạo hình. Không lan man sang lịch sử hình thành."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Chia đúng 3 tiểu mục súc tích (~210 từ), nêu rõ giấy dó quét điệp, màu tự nhiên và ván khắc gỗ thị — nhưng chưa có phân tích ví dụ tranh cụ thể.</p>
+              </div>
+
+              <div class="compare-box allow">
+                <span class="tier-badge">03 · NÂNG CAO (ROLE + BẢNG + GUARDRAIL)</span>
+                <p class="prompt-quote">"Đóng vai nhà nghiên cứu Mỹ thuật học Việt Nam. Hãy tóm tắt nội dung học thuật về ngôn ngữ tạo hình của tranh dân gian Đông Hồ cho sinh viên NUAE theo cấu trúc: (1) Bảng 3 dòng gồm Chất liệu – Kỹ thuật – Thẩm mỹ; (2) 01 ví dụ phân tích ngắn qua bức 'Đám cưới chuột'; (3) 03 từ khóa học thuật cốt lõi. Giới hạn 250 từ. Ràng buộc: chỉ nêu đặc điểm đã được thừa nhận rộng rãi, không tự bịa tên sách hay số liệu."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Ra bảng 3 dòng chuẩn phiếu học tập, phân tích cô đọng bức <em>Đám cưới chuột</em> và chốt 3 từ khóa học thuật (<em>Tính ước lệ, Tính trang trí, Tính biểu tượng</em>), không bịa nguồn.</p>
+              </div>
+            </div>
+
+            <div class="figure-frame" style="max-width:100%; margin-top:1.15rem;">
+              <button class="zoom-trigger" type="button"
+                data-lightbox-src="assets/images/bai3_tacvu1.webp"
+                data-lightbox-alt="Ảnh chụp màn hình thử nghiệm Tác vụ 1 trên ChatGPT: Prompt Cơ bản so với Prompt Nâng cao"
+                data-lightbox-caption="Hình 1. Tác vụ 1 (Tranh dân gian Đông Hồ) — Đối chiếu thực nghiệm ChatGPT giữa Prompt Cơ bản và Prompt Nâng cao">
+                <img src="assets/images/bai3_tacvu1.webp" alt="Ảnh chụp màn hình thử nghiệm Tác vụ 1 trên ChatGPT" loading="lazy" />
+              </button>
+              <div class="figure-caption">
+                <span>Hình 1. Đối chiếu trực tiếp trên ChatGPT — Tác vụ 1 (bấm ảnh để phóng to).</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- TÁC VỤ 2 -->
+          <section class="prompt-task-panel" data-prompt-panel="t2" hidden>
+            <div class="task-panel-head">
+              <span class="mono" style="color:var(--accent);">TÁC VỤ 02 · GIẢI THÍCH KHÁI NIỆM PHỨC TẠP</span>
+              <h4>Chủ đề: Tỷ lệ vàng (Golden Ratio) trong bố cục nghệ thuật tạo hình</h4>
+            </div>
+
+            <div class="prompt-tiers">
+              <div class="compare-box forbid">
+                <span class="tier-badge">01 · CƠ BẢN</span>
+                <p class="prompt-quote">"Giải thích tỷ lệ vàng là gì?"</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Nặng về công thức toán học φ ≈ 1,618 và dãy Fibonacci; chỉ lướt qua ứng dụng mỹ thuật nên khó vận dụng trực tiếp khi phác thảo bố cục.</p>
+              </div>
+
+              <div class="compare-box mid">
+                <span class="tier-badge">02 · CẢI TIẾN (NGỮ CẢNH + VÍ DỤ)</span>
+                <p class="prompt-quote">"Hãy giải thích khái niệm Tỷ lệ vàng (Golden Ratio) trong bố cục mỹ thuật cho sinh viên ngành Nghệ thuật dễ hiểu, tránh công thức toán phức tạp. Trình bày gồm: bản chất bằng ngôn ngữ hình ảnh, 02 ví dụ tác phẩm kinh điển và cách áp dụng khi phác thảo bố cục tranh. Tối đa 250 từ."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Diễn giải trực quan, gắn đúng ngành Nghệ thuật nhưng chưa phân biệt sắc nét Tỷ lệ vàng với Quy tắc 1/3 và chưa có quy trình chia khung thực hành.</p>
+              </div>
+
+              <div class="compare-box allow">
+                <span class="tier-badge">03 · NÂNG CAO (ROLE + CHAIN-OF-THOUGHT)</span>
+                <p class="prompt-quote">"Đóng vai giảng viên môn Nguyên lý thị giác tại NUAE. Hãy giải thích Tỷ lệ vàng trong tạo hình theo chuỗi tư duy 4 bước (Chain-of-Thought): Bước 1 – Định nghĩa trực giác bằng ví dụ đời thường; Bước 2 – So sánh nhanh Tỷ lệ vàng (1:1,618) với Quy tắc 1/3 để tránh nhầm lẫn; Bước 3 – Giải mã cách đặt điểm nhấn thị giác trong 01 bức tranh kinh điển; Bước 4 – Đưa ra quy trình 3 bước ứng dụng khi vẽ phác thảo khung A3. Cuối bài thêm 01 câu hỏi tự kiểm tra hiểu bài."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Lập luận tuần tự đúng 4 bước sư phạm: trực giác đời thường, bảng đối chiếu Tỷ lệ vàng vs. Quy tắc 1/3, giải mã điểm nhấn trong <em>Mona Lisa</em>, quy trình dựng khung A3 và câu hỏi kiểm tra.</p>
+              </div>
+            </div>
+
+            <div class="figure-frame" style="max-width:100%; margin-top:1.15rem;">
+              <button class="zoom-trigger" type="button"
+                data-lightbox-src="assets/images/bai3_tacvu2.webp"
+                data-lightbox-alt="Ảnh chụp màn hình thử nghiệm Tác vụ 2 trên ChatGPT: Prompt Cơ bản so với Chain-of-Thought"
+                data-lightbox-caption="Hình 2. Tác vụ 2 (Tỷ lệ vàng) — Đối chiếu thực nghiệm ChatGPT giữa giải thích cơ bản và chuỗi tư duy Chain-of-Thought">
+                <img src="assets/images/bai3_tacvu2.webp" alt="Ảnh chụp màn hình thử nghiệm Tác vụ 2 trên ChatGPT" loading="lazy" />
+              </button>
+              <div class="figure-caption">
+                <span>Hình 2. Đối chiếu trực tiếp trên ChatGPT — Tác vụ 2 (bấm ảnh để phóng to).</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- TÁC VỤ 3 -->
+          <section class="prompt-task-panel" data-prompt-panel="t3" hidden>
+            <div class="task-panel-head">
+              <span class="mono" style="color:var(--accent);">TÁC VỤ 03 · TẠO BỘ CÂU HỎI ÔN TẬP</span>
+              <h4>Chủ đề: Trường phái Ấn tượng (Impressionism) — Lịch sử Mỹ thuật Thế giới</h4>
+            </div>
+
+            <div class="prompt-tiers">
+              <div class="compare-box forbid">
+                <span class="tier-badge">01 · CƠ BẢN</span>
+                <p class="prompt-quote">"Tạo câu hỏi ôn tập về trường phái Ấn tượng."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Sinh 10 câu hỏi tổng quát dàn trải, chưa phân tầng mức độ tư duy đại học và chưa có câu tự luận phân tích tác phẩm kèm tiêu chí chấm điểm.</p>
+              </div>
+
+              <div class="compare-box mid">
+                <span class="tier-badge">02 · CẢI TIẾN (CẤU TRÚC + ĐÁP ÁN)</span>
+                <p class="prompt-quote">"Tạo bộ 05 câu hỏi ôn thi môn Lịch sử Mỹ thuật về Trường phái Ấn tượng (Impressionism) gồm: 03 câu trắc nghiệm 4 lựa chọn (A–D) và 02 câu tự luận ngắn. Yêu cầu có đáp án đúng và giải thích 1–2 câu cho mỗi câu hỏi, tập trung vào kỹ thuật ánh sáng và nét cọ."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Có đáp án và giải thích rõ, bám kỹ thuật vẽ ngoài trời (<em>plein-air</em>), nhưng phương án nhiễu còn dễ đoán và chưa chia bậc thang Bloom.</p>
+              </div>
+
+              <div class="compare-box allow">
+                <span class="tier-badge">03 · NÂNG CAO (ROLE + FEW-SHOT + BLOOM)</span>
+                <p class="prompt-quote">"Đóng vai giảng viên Lịch sử Mỹ thuật. Soạn 04 câu hỏi ôn tập chủ đề Trường phái Ấn tượng (gồm 03 trắc nghiệm phân tầng Bloom: Nhận biết – Thông hiểu – Vận dụng và 01 câu tự luận phân tích bức 'Ấn tượng, mặt trời mọc' kèm 3 ý chấm điểm). Phương án nhiễu phải hợp lý. Trình bày đúng định dạng mẫu (Few-Shot)..."</p>
+                <p class="tier-eval"><strong>Kết quả AI:</strong> Bám sát 100% khung mẫu Few-Shot, phương án nhiễu có tính phân loại cao, đầy đủ 3 bậc Bloom và có rubric 3 ý chấm điểm cho bức <em>Impression, soleil levant</em> của Monet.</p>
+              </div>
+            </div>
+
+            <div class="figure-frame" style="max-width:100%; margin-top:1.15rem;">
+              <button class="zoom-trigger" type="button"
+                data-lightbox-src="assets/images/bai3_tacvu3.webp"
+                data-lightbox-alt="Ảnh chụp màn hình thử nghiệm Tác vụ 3 trên ChatGPT: Prompt Cơ bản so với Few-Shot phân tầng Bloom"
+                data-lightbox-caption="Hình 3. Tác vụ 3 (Trường phái Ấn tượng) — Đối chiếu thực nghiệm ChatGPT giữa bộ đề cơ bản và Few-Shot theo thang Bloom">
+                <img src="assets/images/bai3_tacvu3.webp" alt="Ảnh chụp màn hình thử nghiệm Tác vụ 3 trên ChatGPT" loading="lazy" />
+              </button>
+              <div class="figure-caption">
+                <span>Hình 3. Đối chiếu trực tiếp trên ChatGPT — Tác vụ 3 (bấm ảnh để phóng to).</span>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <!-- d. PHÂN TÍCH & CÔNG THỨC R-C-T-F-V -->
+        <article id="phan-tich" class="case-card" data-reveal>
+          <h2>d. Phân tích hiệu quả &amp; Công thức R–C–T–F–V</h2>
+          <p>
+            Kết quả đánh giá trên 05 tiêu chí (bám sát mục tiêu, cấu trúc trình bày, độ sâu chuyên ngành, kiểm soát ảo giác, tính ứng dụng ôn tập) cho thấy điểm trung bình tăng từ <strong>2,1 / 5</strong> (Prompt cơ bản) lên <strong>4,9 / 5</strong> (Prompt nâng cao) nhờ 04 cơ chế: thu hẹp không gian dự đoán ngữ nghĩa, kích hoạt thuật ngữ chuyên môn bằng <em>Role Prompting</em>, buộc suy luận từng bước bằng <em>Chain-of-Thought</em> và khóa chuẩn đầu ra bằng <em>Few-Shot + Guardrails</em>.
+          </p>
+
+          <h3>Khung 5 bước viết Prompt học thuật (R–C–T–F–V)</h3>
+          <div class="principles-grid">
+            <div class="principle-tile">
+              <div class="p-num">01 · R</div>
+              <h3>Role (Vai trò)</h3>
+              <p>Gán chuyên môn rõ cho AI (nhà nghiên cứu mỹ thuật, giảng viên nguyên lý thị giác) để định hình chuẩn văn phong và thuật ngữ.</p>
+            </div>
+            <div class="principle-tile">
+              <div class="p-num">02 · C</div>
+              <h3>Context (Ngữ cảnh)</h3>
+              <p>Chỉ rõ người học (sinh viên ngành gì), mục tiêu ôn tập và phạm vi loại trừ để AI không viết lan man.</p>
+            </div>
+            <div class="principle-tile">
+              <div class="p-num">03 · T</div>
+              <h3>Task &amp; Technique</h3>
+              <p>Kết hợp động từ hành động cụ thể với Chain-of-Thought cho bài giải thích và Few-Shot cho bài tạo đề/bảng.</p>
+            </div>
+            <div class="principle-tile">
+              <div class="p-num">04 · F</div>
+              <h3>Format (Định dạng)</h3>
+              <p>Quy định bảng biểu, số mục, giới hạn số từ hoặc thang điểm rubric để nhận kết quả đọc lướt và dùng được ngay.</p>
+            </div>
+            <div class="principle-tile p5">
+              <div class="p-num">05 · V</div>
+              <h3>Verification (Ràng buộc kiểm chứng)</h3>
+              <p>Luôn kèm ràng buộc không tự bịa tên sách/số liệu, tinh chỉnh lặp đa vòng và tự đối chiếu lại với giáo trình hoặc Google Scholar trước khi đưa vào bài học.</p>
             </div>
           </div>
         </article>
 
-        <nav class="case-nav" aria-label="Điều hướng giữa các bài tập">
-          <a class="btn-sharp" href="bai2.html">← Bài 2: Tìm kiếm học thuật</a>
+        <nav class="case-nav" aria-label="Điều hướng giữa các dự án">
+          <a class="btn-sharp" href="bai2.html">Dự án 2: Tìm kiếm học thuật</a>
           <a class="split-cta" href="bai4.html">
-            <span class="split-cta-label">Bài 4: Hợp tác trực tuyến</span>
+            <span class="split-cta-label">Dự án 4: Hợp tác trực tuyến</span>
             <span class="split-cta-arrow" aria-hidden="true"><span>→</span></span>
           </a>
         </nav>
@@ -167,20 +341,29 @@
         <div>
           <div class="footer-accent-bar"></div>
           <p style="color:var(--ink-soft); max-width:44ch; margin-bottom:1.5rem;">
-            Toàn bộ 06 bài tập thực hành, cảm nhận cá nhân và sản phẩm học phần Công nghệ số &amp; Ứng dụng AI đều được hệ thống hóa công khai trong Portfolio này.
+            Toàn bộ 06 dự án thực hành, cảm nhận cá nhân và sản phẩm học phần Công nghệ số &amp; Ứng dụng AI đều được hệ thống hóa công khai trong Portfolio này.
           </p>
-          <a class="split-cta" href="conclusion.html">
-            <span class="split-cta-label">Đọc trang Tổng kết</span>
-            <span class="split-cta-arrow" aria-hidden="true"><span>↗</span></span>
+          <!-- From Uiverse.io by aguerquin - https://uiverse.io/aguerquin/pretty-bat-39 -->
+          <a class="cube-cta" href="conclusion.html">
+            <span class="cube-cta-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+            </span>
+            <span class="cube-cta-box">
+              <span class="cube-cta-side cube-cta-front">Đọc trang Tổng kết</span>
+              <span class="cube-cta-side cube-cta-top">Mở trang Tổng kết</span>
+            </span>
           </a>
         </div>
       </div>
       <div class="footer-index-row">
         <span class="ruri-eyebrow">SITE INDEX / 01—09</span>
         <div class="footer-index-links">
-          <a class="ruri-link" href="index.html">Giới thiệu ↗</a>
-          <a class="ruri-link" href="projects.html">06 Dự án ↗</a>
-          <a class="ruri-link" href="conclusion.html">Tổng kết ↗</a>
+          <a class="ruri-link" href="index.html">Giới thiệu</a>
+          <a class="ruri-link" href="projects.html">06 Dự án</a>
+          <a class="ruri-link" href="conclusion.html">Tổng kết</a>
         </div>
       </div>
     </div>
@@ -188,7 +371,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-wordmark" aria-hidden="true">INF2501<span class="dot">.</span></div>
+      <div class="footer-wordmark" aria-hidden="true">KIMNGAN<span class="dot">.</span></div>
     </div>
     <div class="footer-inner">
       <p><strong><span data-student="hoTen">[Điền họ và tên sinh viên]</span></strong> — MSSV: <span data-student="maSV">[Điền mã sinh viên]</span> — Lớp: <span data-student="lop">[Điền lớp]</span></p>

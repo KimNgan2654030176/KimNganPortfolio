@@ -603,9 +603,20 @@ function initPromptCompareTabs() {
   for (const tab of tabs) {
     tab.addEventListener("click", () => {
       const target = tab.getAttribute("data-prompt-tab");
+      const showAll = target === "both" || target === "all";
       for (const t of tabs) t.setAttribute("aria-pressed", String(t === tab));
+      const shown = [];
       for (const p of panels) {
-        p.hidden = target !== "both" && p.getAttribute("data-prompt-panel") !== target;
+        const match = showAll || p.getAttribute("data-prompt-panel") === target;
+        p.hidden = !match;
+        if (match) shown.push(p);
+      }
+      if (shown.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        gsap.fromTo(
+          shown,
+          { opacity: 0.25, y: 10 },
+          { opacity: 1, y: 0, duration: 0.32, stagger: 0.05, ease: "power2.out", clearProps: "transform,opacity" }
+        );
       }
     });
   }
