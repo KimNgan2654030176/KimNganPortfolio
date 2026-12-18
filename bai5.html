@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bài 5 — Portfolio INF2501</title>
-  <script>try{if(localStorage.getItem("ruri-theme")==="dark"){document.documentElement.dataset.theme="dark";}}catch{}</script>
+  <title>Dự án 5: Sáng tạo nội dung số — Portfolio INF2501</title>
+  <script>try { if (localStorage.getItem("ruri-theme") === "dark") { document.documentElement.dataset.theme = "dark"; } const l = localStorage.getItem("ruri-lang"); if (l === "vi" || l === "en") { document.documentElement.lang = l; } } catch { }</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Be+Vietnam+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -17,7 +17,7 @@
     <div class="header-inner">
       <!-- From Uiverse.io by StealthWorm - https://uiverse.io/StealthWorm/spotty-horse-48 -->
       <a class="site-brand brand-space" href="index.html">
-        <strong class="brand-name" data-student="hoTen">[Điền họ và tên sinh viên]</strong>
+        <strong class="brand-name" data-student="hoTen">Cung Kim Ngân</strong>
         <span class="brand-space-stars-wrap" aria-hidden="true">
           <span class="brand-space-stars"></span>
         </span>
@@ -44,13 +44,13 @@
                 </svg>
               </button>
               <ul id="projects-submenu" class="dropdown-list">
-                <li><a href="projects.html"><span class="plate-num-tag">00</span>Tổng quan Dự án (6 bài)</a></li>
-                <li><a href="bai1.html"><span class="plate-num-tag">01</span>Bài 1: Tệp tin và thư mục</a></li>
-                <li><a href="bai2.html"><span class="plate-num-tag">02</span>Bài 2: Tìm kiếm học thuật</a></li>
-                <li><a href="bai3.html"><span class="plate-num-tag">03</span>Bài 3: Viết Prompt hiệu quả</a></li>
-                <li><a href="bai4.html"><span class="plate-num-tag">04</span>Bài 4: Hợp tác trực tuyến</a></li>
-                <li><a href="bai5.html" aria-current="page"><span class="plate-num-tag">05</span>Bài 5: Sáng tạo nội dung số</a></li>
-                <li><a href="bai6.html"><span class="plate-num-tag">06</span>Bài 6: AI có trách nhiệm</a></li>
+                <li><a href="projects.html"><span class="plate-num-tag">00</span>Tổng quan Dự án (6 dự án)</a></li>
+                <li><a href="bai1.html"><span class="plate-num-tag">01</span>Dự án 1: Tệp tin và thư mục</a></li>
+                <li><a href="bai2.html"><span class="plate-num-tag">02</span>Dự án 2: Tìm kiếm học thuật</a></li>
+                <li><a href="bai3.html"><span class="plate-num-tag">03</span>Dự án 3: Viết Prompt hiệu quả</a></li>
+                <li><a href="bai4.html"><span class="plate-num-tag">04</span>Dự án 4: Hợp tác trực tuyến</a></li>
+                <li><a href="bai5.html" aria-current="page"><span class="plate-num-tag">05</span>Dự án 5: Sáng tạo nội dung số</a></li>
+                <li><a href="bai6.html"><span class="plate-num-tag">06</span>Dự án 6: AI có trách nhiệm</a></li>
               </ul>
             </li>
             <li><a class="nav-menu-link" href="conclusion.html">Tổng kết</a></li>
@@ -79,7 +79,7 @@
         </div>
         <div class="page-header-grid">
           <h1 data-split>Dự án 5: Sáng tạo nội dung với AI<span class="accent-text">.</span></h1>
-          <p class="lead">Trưng bày sản phẩm nội dung số hoàn thiện (hình ảnh, video hoặc bài viết) có sự hỗ trợ của công cụ AI tạo sinh.</p>
+          <p class="lead">Video nhóm “AI đang thay đổi nghề thiết kế đồ họa — Cơ hội hay mối đe dọa?” cùng báo cáo kịch bản, phân công, nhận xét chéo và bài học rút ra.</p>
         </div>
       </div>
     </section>
@@ -88,41 +88,167 @@
       <aside class="case-rail" aria-label="Thông tin dự án">
         <div class="rail-title">Hồ sơ dự án · 05</div>
         <div class="rail-meta">
-          <div><span>Chủ đề</span><strong>Chương 5 · Sáng tạo nội dung số</strong></div>
-          <div><span>Công cụ</span><strong>Canva · Công cụ AI tạo sinh</strong></div>
-          <div><span>Sản phẩm</span><strong>Ấn phẩm truyền thông đa phương tiện</strong></div>
+          <div><span>Chủ đề</span><strong>Chương 5 · AI &amp; nghề thiết kế</strong></div>
+          <div><span>Công cụ</span><strong>Gemini · ChatGPT · Claude · Canva · CapCut AI</strong></div>
+          <div><span>Sản phẩm</span><strong>Video nhóm · Báo cáo PDF 7 trang</strong></div>
         </div>
         <ul class="rail-toc">
           <li><a href="#muc-tieu">a. Mục tiêu dự án</a></li>
           <li><a href="#qua-trinh">b. Quá trình thực hiện</a></li>
-          <li><a href="#san-pham">c. Sản phẩm cuối cùng</a></li>
+          <li><a href="#san-pham">c. Video &amp; Báo cáo</a></li>
         </ul>
       </aside>
 
       <div class="case-content">
+        <!-- a. MỤC TIÊU -->
         <article id="muc-tieu" class="case-card" data-reveal>
-          <h2>a. Mục tiêu bài tập</h2>
-          <p>Kết hợp tư duy thẩm mỹ cá nhân của sinh viên nghệ thuật với công cụ AI tạo sinh để thiết kế sản phẩm truyền thông/nội dung số hoàn chỉnh, đảm bảo bản quyền.</p>
+          <h2>a. Mục tiêu dự án</h2>
+          <p>
+            Kết hợp tư duy thẩm mỹ của sinh viên nghệ thuật với các công cụ AI tạo sinh để làm một video nhóm hoàn chỉnh, trả lời câu hỏi: <strong>AI là cơ hội hay mối đe dọa đối với nhà thiết kế đồ họa?</strong> Dự án đồng thời rèn kỹ năng viết kịch bản, phối hợp nhóm, viết prompt và sử dụng AI có kiểm chứng.
+          </p>
         </article>
 
+        <!-- b. QUÁ TRÌNH -->
         <article id="qua-trinh" class="case-card" data-reveal>
           <h2>b. Tóm tắt quá trình thực hiện</h2>
-          <p>[Điền tóm tắt ý tưởng sáng tác, công cụ AI đã sử dụng và mục đích cụ thể, các bước chỉnh sửa hậu kỳ thủ công để mang dấu ấn cá nhân.]</p>
-        </article>
+          <p>
+            Nhóm <strong>CNS7_12</strong> (lớp <strong>INF2501_12</strong>) gồm 5 thành viên thuộc nhóm ngành Xã hội – Nhân văn và Nghệ thuật. Chủ đề được chọn vì gần gũi với thực tế Việt Nam: freelancer, agency và doanh nghiệp nhỏ luôn cần logo, banner nhanh và giá rẻ. Trước đây một bộ nhận diện mất vài ngày, nay bản nháp đầu tiên với AI chỉ mất vài phút.
+          </p>
 
-        <article id="san-pham" class="case-card" data-reveal>
-          <h2>c. Sản phẩm cuối cùng</h2>
-          <div class="placeholder-dropzone">
-            <strong>Khu vực nhúng sản phẩm thật của sinh viên</strong>
-            <p style="margin-bottom:0;">Sản phẩm nội dung số hoàn thiện nhúng trực tiếp (ảnh độ phân giải cao, video hoặc bài viết) kèm khai báo công cụ AI minh bạch.</p>
+          <h3>Công cụ AI nhóm đã sử dụng</h3>
+          <div class="principles-grid">
+            <div class="principle-tile">
+              <div class="p-num">01 · TẠO ẢNH</div>
+              <h3>Gemini · ChatGPT</h3>
+              <p>Sinh hình ảnh và ý tưởng từ prompt; ChatGPT còn hỗ trợ viết nội dung và soạn prompt đưa sang Canva.</p>
+            </div>
+            <div class="principle-tile">
+              <div class="p-num">02 · CHỈNH SỬA</div>
+              <h3>CapCut AI</h3>
+              <p>Tách nền, chỉnh ảnh, lọc âm thanh cho phần demo trước/sau.</p>
+            </div>
+            <div class="principle-tile">
+              <div class="p-num">03 · THIẾT KẾ</div>
+              <h3>Canva</h3>
+              <p>Làm tiêu đề, thuyết trình, infographic và banner mẫu cho doanh nghiệp nhỏ.</p>
+            </div>
+            <div class="principle-tile">
+              <div class="p-num">04 · DỰNG VIDEO</div>
+              <h3>Claude · Kling AI</h3>
+              <p>Hỗ trợ dựng, phụ đề và thử prompt trong giai đoạn hoàn thiện kịch bản.</p>
+            </div>
           </div>
 
+          <h3>Cấu trúc kịch bản video (~5 phút 15 giây)</h3>
+          <div class="table-scroll">
+            <table class="editorial-table">
+              <thead>
+                <tr><th>Thời gian</th><th>Phần</th><th>Nội dung</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="mono">0:00–0:15</td><td><strong>Mở đầu</strong></td><td>Câu hỏi gây tò mò “ảnh nào do người, ảnh nào do AI?” và giới thiệu nhóm.</td></tr>
+                <tr><td class="mono">0:15–0:50</td><td><strong>Giới thiệu lĩnh vực</strong></td><td>Thiết kế đồ họa là gì, vì sao AI tác động mạnh.</td></tr>
+                <tr class="is-owner"><td class="mono">0:50–1:30</td><td><strong>Ứng dụng 1</strong></td><td>Tạo ảnh bằng AI kèm demo prompt <em>(phần của Cung Kim Ngân)</em>.</td></tr>
+                <tr><td class="mono">1:30–2:30</td><td><strong>Ứng dụng 2</strong></td><td>Chỉnh sửa ảnh thông minh: so sánh trước/sau, xóa nền, mở rộng khung hình.</td></tr>
+                <tr><td class="mono">2:30–3:30</td><td><strong>Ứng dụng 3</strong></td><td>AI cho doanh nghiệp nhỏ Việt Nam: Canva AI tạo banner Black Friday.</td></tr>
+                <tr><td class="mono">3:30–4:45</td><td><strong>Lợi ích &amp; thách thức</strong></td><td>Infographic hai cột và đối thoại giữa hai thành viên.</td></tr>
+                <tr><td class="mono">4:45–5:15</td><td><strong>Kết luận</strong></td><td>Thông điệp về tương lai và lời cảm ơn.</td></tr>
+              </tbody>
+            </table>
+          </div>
         </article>
 
-        <nav class="case-nav" aria-label="Điều hướng giữa các bài tập">
-          <a class="btn-sharp" href="bai4.html">← Bài 4: Hợp tác trực tuyến</a>
+        <!-- c. SẢN PHẨM -->
+        <article id="san-pham" class="case-card" data-reveal>
+          <h2>c. Sản phẩm cuối cùng</h2>
+
+          <h3>1. Video nhóm CNS7_12</h3>
+          <div class="video-frame">
+            <video controls preload="metadata" playsinline poster="assets/images/bai5_poster.webp">
+              <source src="assets/clipbai5.mp4" type="video/mp4" />
+              Trình duyệt của bạn chưa hỗ trợ phát video. Bạn có thể tải video tại <a href="assets/clipbai5.mp4">đây</a>.
+            </video>
+          </div>
+          <p class="video-note">Video nhóm “AI đang thay đổi nghề thiết kế đồ họa — Cơ hội hay mối đe dọa?”. Bấm Play để xem trực tiếp trên trang.</p>
+
+          <div class="report-banner">
+            <div>
+              <span class="mono" style="color:var(--accent);">BÁO CÁO VIDEO NHÓM · 7 TRANG</span>
+              <p style="margin:0.35rem 0 0;">Kịch bản chi tiết, phân công, tiến độ, nhận xét chéo giữa thành viên, khó khăn gặp phải và kết luận.</p>
+            </div>
+            <a class="btn-sharp" href="assets/BaoCao_Bai5_VideoNhom.pdf" target="_blank" rel="noopener">Mở báo cáo PDF</a>
+          </div>
+
+          <h3>2. Lợi ích và thách thức của AI trong thiết kế</h3>
+          <div class="compare-grid">
+            <div class="compare-box allow">
+              <h3>Lợi ích</h3>
+              <ul>
+                <li>Nhanh: bản nháp đầu tiên chỉ mất vài phút.</li>
+                <li>Chi phí thấp, tăng năng suất.</li>
+                <li>Dân chủ hóa thiết kế: ai cũng có thể thử ý tưởng.</li>
+              </ul>
+            </div>
+            <div class="compare-box forbid">
+              <h3>Thách thức</h3>
+              <ul>
+                <li>Bản quyền hình ảnh do AI tạo còn mơ hồ.</li>
+                <li>Công việc đơn giản (logo, banner giá rẻ) dễ bị thu hẹp.</li>
+                <li>Sản phẩm “na ná nhau”, lỗi chi tiết như chữ tiếng Việt có dấu.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>3. Giải pháp nhóm đề xuất</h3>
+          <div class="table-scroll">
+            <table class="editorial-table">
+              <thead>
+                <tr><th>Thách thức</th><th>Giải pháp</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Bản quyền &amp; đạo đức</strong></td><td>Ưu tiên công cụ có nguồn dữ liệu rõ ràng (ví dụ Adobe Firefly), đọc kỹ điều khoản và ghi chú khi dùng AI trong sản phẩm thương mại.</td></tr>
+                <tr><td><strong>Việc đơn giản bị thu hẹp</strong></td><td>Chuyển sang giá trị AI khó thay thế: tư duy thương hiệu, tư vấn ý tưởng, kể chuyện bằng hình ảnh.</td></tr>
+                <tr><td><strong>Sản phẩm giống nhau</strong></td><td>Dùng AI để phác thảo rồi tự chỉnh, thêm phong cách cá nhân và yếu tố văn hóa Việt Nam.</td></tr>
+                <tr><td><strong>Chất lượng không ổn định</strong></td><td>Viết prompt cụ thể, kiểm tra và chỉnh tay bằng Photoshop/Illustrator trước khi giao khách.</td></tr>
+                <tr><td><strong>Phụ thuộc công cụ</strong></td><td>Vẫn rèn nền tảng bố cục, màu sắc, typography; kết hợp công cụ miễn phí như Canva, Copilot Designer.</td></tr>
+                <tr><td><strong>Thông tin sai lệch, ảnh giả</strong></td><td>Kiểm chứng nguồn, gắn nhãn nội dung do AI tạo, tuân thủ quy định pháp luật.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>4. Phân công trong nhóm</h3>
+          <div class="table-scroll">
+            <table class="editorial-table">
+              <thead>
+                <tr><th>Thành viên</th><th>Vai trò chính</th><th>Phần thuyết trình</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Trương Ngọc Mai</strong><br /><span class="muted">Trưởng nhóm</span></td><td>Điều phối tiến độ, viết kịch bản tổng, infographic, thumbnail, tiêu đề, xử lý âm thanh, dựng video tổng, viết báo cáo.</td><td>Mở đầu, kết luận</td></tr>
+                <tr><td><strong>Lâm Bảo Ngọc</strong><br /><span class="muted">Thư ký</span></td><td>Nghiên cứu nội dung, kiểm chứng thông tin, tìm infographic, thumbnail, Canva tổng.</td><td>Giới thiệu lĩnh vực, thách thức</td></tr>
+                <tr class="is-owner"><td><strong>Cung Kim Ngân</strong><br /><span class="muted">Thành viên 3</span></td><td>Thực hiện demo ứng dụng 1, ghi lại các prompt đã dùng, góp ý kịch bản.</td><td>Ứng dụng 1</td></tr>
+                <tr><td><strong>Vũ Trà My</strong><br /><span class="muted">Thành viên 4</span></td><td>Thực hiện demo ứng dụng 2 và 3, ghi lại prompt đã dùng.</td><td>Ứng dụng 2, 3</td></tr>
+                <tr><td><strong>Bùi Bích Ngọc</strong><br /><span class="muted">Thành viên 5</span></td><td>Tìm tư liệu và ví dụ Việt Nam, infographic, thumbnail, tiêu đề, viết mail; nêu giải pháp và thách thức.</td><td>Lợi ích &amp; thách thức</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>5. Khó khăn và bài học</h3>
+          <ul class="checklist">
+            <li>AI đôi khi tạo lỗi chi tiết, đặc biệt chữ tiếng Việt có dấu và bố cục, nên nhóm phải thử nhiều prompt và chỉnh tay lại.</li>
+            <li>Kết quả từ các công cụ không đồng đều, nhiều ảnh có phong cách giống nhau; nhóm phải chọn lọc và bổ sung yếu tố riêng.</li>
+            <li>Bản quyền ảnh do AI tạo còn chưa rõ ràng nên nhóm ưu tiên công cụ minh bạch nguồn dữ liệu.</li>
+            <li>Giữ video đúng thời lượng và nói rõ ràng, không quá nhanh.</li>
+          </ul>
+          <div class="student-note-box">
+            <span class="mono">BÀI HỌC</span>
+            <p>AI là công cụ hỗ trợ mạnh nhưng kết quả tốt vẫn phụ thuộc vào tư duy sáng tạo, gu thẩm mỹ và khả năng kiểm chứng của con người. AI không thay thế nhà thiết kế, nhưng nhà thiết kế biết dùng AI sẽ đi xa hơn người không biết.</p>
+          </div>
+        </article>
+
+        <nav class="case-nav" aria-label="Điều hướng giữa các dự án">
+          <a class="btn-sharp" href="bai4.html">Dự án 4: Hợp tác trực tuyến</a>
           <a class="split-cta" href="bai6.html">
-            <span class="split-cta-label">Bài 6: AI có trách nhiệm</span>
+            <span class="split-cta-label">Dự án 6: AI có trách nhiệm</span>
             <span class="split-cta-arrow" aria-hidden="true"><span>→</span></span>
           </a>
         </nav>
@@ -145,7 +271,7 @@
       <div class="footer-wordmark" aria-hidden="true">KIMNGAN<span class="dot">.</span></div>
     </div>
     <div class="footer-inner">
-      <p><strong><span data-student="hoTen">[Điền họ và tên sinh viên]</span></strong> — MSSV: <span data-student="maSV">[Điền mã sinh viên]</span> — Lớp: <span data-student="lop">[Điền lớp]</span></p>
+      <p><strong><span data-student="hoTen">Cung Kim Ngân</span></strong> — MSSV: <span data-student="maSV">2654030176</span> — Lớp: <span data-student="lop">[Điền lớp]</span></p>
       <p>Học phần: <span data-student="hocPhan">Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501)</span></p>
     </div>
   </footer>
