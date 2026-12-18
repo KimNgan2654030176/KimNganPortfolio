@@ -89,7 +89,6 @@ export const TRANSLATIONS = {
     },
     margins: {
       eyebrow: "[ 04 ] / IN THE MARGINS",
-      eyebrowRight: "VISUAL STUDIES · 01—03",
       title: 'IN THE MARGINS<span class="accent-text">.</span>',
       lead: "Small visual experiments in layout, typography, and color — the editorial grammar behind this portfolio.",
       clickHint: "CLICK",
@@ -291,7 +290,6 @@ export const TRANSLATIONS = {
     },
     margins: {
       eyebrow: "[ 04 ] / BÊN LỀ SỔ PHÁC THẢO",
-      eyebrowRight: "THỰC HÀNH THỊ GIÁC · 01—03",
       title: 'BÊN LỀ XƯỞNG VẼ<span class="accent-text">.</span>',
       lead: "Vài thử nghiệm nhỏ về bố cục, chữ viết và bảng màu — ngôn ngữ thị giác làm nên toàn bộ Portfolio này.",
       clickHint: "BẤM ĐỔI",
